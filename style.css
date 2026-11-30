@@ -15,3 +15,4 @@ h1{font-size:1.7rem;line-height:1.25}h2{font-size:1.15rem;margin-top:1.8em}
 .shots img{width:100%;height:auto;aspect-ratio:486/988;object-fit:cover;object-position:top;border-radius:12px;display:block}
 footer{border-top:1px solid var(--line);margin-top:48px;padding-top:16px;padding-bottom:32px;font-size:.9rem;color:var(--muted)}
 footer a{margin-right:14px;display:inline-block}
+.shots.wide{grid-template-columns:1fr}.shots.wide img{aspect-ratio:1688/780}
